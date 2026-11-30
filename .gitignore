@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+.DS_Store
+.content_version
+.content_version.fp
+server.log
+.env

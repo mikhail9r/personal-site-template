@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>__PAGE_TITLE__</title>
+  <meta name="description" content="__META_DESCRIPTION__">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="__PAGE_TITLE__">
+  <meta property="og:description" content="__META_DESCRIPTION__">
+  <meta property="og:image" content="__OG_IMAGE__">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#7c6cf0">
+  <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+  <link rel="preload" href="assets/js/app.js" as="script">
+  <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-term">
+      <span class="term-prompt">$</span>
+      <span class="term-cmd" id="term-cmd"></span><span class="term-caret"></span>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#profile-card">К содержимому</a>
+
+  <header class="topbar">
+    <div class="topbar-pill">
+      <div class="topbar-inner">
+        <span class="topbar-logo"><span class="topbar-dot"></span><span id="topbar-name">Профиль</span></span>
+        <nav class="topbar-socials" id="topbar-socials" aria-label="Сообщество"></nav>
+        <button class="icon-btn lang-btn" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Переключить тему"></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="dotnav" id="dotnav" aria-label="Навигация по разделам"></nav>
+
+  <main class="page">
+    <section class="card profile-card" id="profile-card">
+      <div class="profile-banner" id="profile-banner" role="img" aria-label="Баннер профиля"></div>
+      <div class="profile-body">
+        <div class="avatar-wrap">
+          <img class="avatar" id="avatar" src="assets/img/avatar.webp" alt="Аватар профиля" width="132" height="132">
+          <span class="avatar-ring" id="avatar-ring" hidden></span>
+          <span class="avatar-dot" id="avatar-dot" title="Не беспокоить"></span>
+        </div>
+
+        <div class="profile-head">
+          <h1 class="display-name" id="display-name"></h1>
+          <p class="user-handle" id="user-handle"></p>
+          <div class="status-pill" id="status-pill" hidden>
+            <span class="status-emoji" id="status-emoji"></span>
+            <span class="status-text" id="status-text"></span>
+          </div>
+          <p class="profile-desc" id="profile-desc"></p>
+        </div>
+
+        <div class="profile-meta" id="profile-meta"></div>
+
+        <div class="profile-actions">
+          <button class="btn btn-primary" id="contact-btn" type="button">Связаться</button>
+          <a class="btn btn-ghost" id="resume-btn" href="assets/files/resume.pdf" download hidden>Резюме</a>
+        </div>
+
+        <div class="ticker" id="ticker" aria-hidden="true">
+          <span class="ticker-text" id="ticker-text"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card section-card" id="about">
+      <h2 class="card-title" data-i18n="aboutTitle">Обо мне</h2>
+      <div class="about-text" id="about-text"></div>
+      <div class="facts" id="facts"></div>
+    </section>
+
+    <section class="card section-card" id="skills">
+      <h2 class="card-title" data-i18n="skillsTitle">Навыки</h2>
+      <div class="counter-row" id="skills-counter"></div>
+      <div class="skill-groups" id="skill-groups"></div>
+    </section>
+
+    <section class="card section-card" id="experience">
+      <h2 class="card-title" data-i18n="achTitle">Достижения и опыт</h2>
+      <div class="trophies" id="trophies"></div>
+    </section>
+
+    <section class="card section-card" id="github" hidden>
+      <h2 class="card-title" data-i18n="ghTitle">Активность на GitHub</h2>
+      <div class="gh-head">
+        <img class="gh-avatar" id="gh-avatar" alt="" width="44" height="44" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+        <div class="gh-stats">
+          <span class="gh-stat"><b id="gh-followers">0</b> <span data-i18n="ghFollowers">подписчиков</span></span>
+          <span class="gh-stat"><b id="gh-repos-count">0</b> <span data-i18n="ghRepos">репозиториев</span></span>
+          <span class="gh-stat"><b id="gh-stars">0</b> <span data-i18n="ghStars">звёзд</span></span>
+        </div>
+        <a class="btn btn-ghost btn-sm" id="gh-profile-link" href="#" target="_blank" rel="noopener"><span data-i18n="ghProfile">Профиль</span> ↗</a>
+      </div>
+      <div class="gh-heatmap" id="gh-heatmap" role="img" aria-label="Карта активности на GitHub"></div>
+      <div class="gh-legend">
+        <span>меньше</span>
+        <span class="gh-cell gh-l0"></span><span class="gh-cell gh-l1"></span><span class="gh-cell gh-l2"></span><span class="gh-cell gh-l3"></span><span class="gh-cell gh-l4"></span>
+        <span>больше</span>
+      </div>
+      <div class="gh-repos" id="gh-repos"></div>
+    </section>
+
+    <section class="card section-card" id="projects">
+      <h2 class="card-title" data-i18n="projectsTitle">Проекты</h2>
+      <div class="projects-grid" id="projects-grid"></div>
+      <p class="projects-more">
+        <a class="btn btn-ghost" id="all-projects-link" href="https://example.com/projects" target="_blank" rel="noopener">Все проекты на GitHub</a>
+      </p>
+    </section>
+
+    <section class="card section-card" id="contacts">
+      <h2 class="card-title" data-i18n="contactsTitle">Контакты</h2>
+      <p class="section-hint">Быстрее всего отвечаю в мессенджерах.</p>
+      <div class="contacts-grid" id="connections"></div>
+    </section>
+
+    <section class="card finale" id="finale">
+      <h2 class="finale-title">Доскроллил до конца?<br>Ты уже знаешь обо мне больше, чем половина HR.</h2>
+      <p class="finale-sub">Осталось нажать одну кнопку — я отвечаю быстро.</p>
+      <a class="btn btn-primary" id="finale-btn" href="https://example.com/contact" target="_blank" rel="noopener">
+        <svg class="btn-tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2l-4.9-1.5c-1.1-.3-1.1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>
+        <span>Написать мне</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p id="footer-copy"></p>
+      <p class="footer-note" id="footer-note"></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="cookie-top" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Согласие на аналитику" hidden>
+    <div class="cookie-banner">
+      <div class="cookie-inner">
+        <span class="cookie-icon" id="cookie-icon" aria-hidden="true"></span>
+        <p class="cookie-text" id="cookie-text">Мы используем Яндекс Метрику, чтобы понять, насколько сайт удобен и полезен.</p>
+        <div class="cookie-actions">
+          <button class="cookie-btn cookie-accept" id="cookie-accept" type="button">Принять</button>
+          <button class="cookie-btn cookie-decline" id="cookie-decline" type="button">Отклонить</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/tech-logos.js"></script>
+  <script src="assets/js/skill-icons.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

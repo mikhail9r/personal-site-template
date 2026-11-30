@@ -1,0 +1,333 @@
+{
+  "contact": {
+    "email": "hello@example.com"
+  },
+  "about": {
+    "facts": [
+      {
+        "icon": "code",
+        "label": "Направление",
+        "value": "Веб-разработка",
+        "labelEn": "Focus",
+        "valueEn": "Web development"
+      },
+      {
+        "icon": "star",
+        "label": "Интересы",
+        "value": "Интерфейсы и автоматизация",
+        "labelEn": "Interests",
+        "valueEn": "Interfaces and automation"
+      }
+    ],
+    "paragraphs": [
+      "Пример персонального сайта-портфолио. Замените этот текст на краткий рассказ о себе."
+    ],
+    "paragraphsEn": [
+      "A sample personal portfolio. Replace this text with a short introduction about yourself."
+    ]
+  },
+  "experience": [
+    {
+      "company": "Учебный хакатон (демо)",
+      "role": "Финалист",
+      "from": "2025",
+      "to": "",
+      "description": "Демонстрационная запись. Замените её на своё достижение.",
+      "companyEn": "Student Hackathon (sample)",
+      "roleEn": "Finalist",
+      "descriptionEn": "Sample entry. Replace it with your own achievement.",
+      "type": "award"
+    },
+    {
+      "company": "Конкурс учебных проектов (демо)",
+      "role": "2 место",
+      "from": "2024",
+      "to": "",
+      "description": "Командный проект по автоматизации задач. Демонстрационные данные.",
+      "companyEn": "Student Project Competition (sample)",
+      "roleEn": "2nd place",
+      "descriptionEn": "A team project focused on task automation. Sample content.",
+      "type": "award"
+    },
+    {
+      "company": "Demo Studio",
+      "role": "Frontend-разработчик — учебная практика",
+      "from": "2025",
+      "to": "2025",
+      "description": "Демонстрационная запись опыта для заполнения шаблона.",
+      "companyEn": "Demo Studio",
+      "roleEn": "Frontend Developer — training placement",
+      "descriptionEn": "Sample experience entry for the template.",
+      "type": "work"
+    },
+    {
+      "company": "Лаборатория интерфейсов (демо)",
+      "role": "Разработчик сайта — учебный проект",
+      "from": "2024",
+      "to": "2024",
+      "description": "Учебный проект по разработке и адаптивной вёрстке сайта.",
+      "companyEn": "Interface Lab (sample)",
+      "roleEn": "Website Developer — student project",
+      "descriptionEn": "A student project focused on website development and responsive layouts.",
+      "type": "work"
+    }
+  ],
+  "hero": {
+    "avatar": "/assets/img/avatar.svg",
+    "banner": "/assets/img/banner.svg",
+    "description": "Веб-разработка | Автоматизация | Открытый исходный код",
+    "name": "Имя Фамилия",
+    "status": "Разработчик",
+    "username": "username",
+    "since": "",
+    "statusEmoji": "✨",
+    "statusText": "Building and learning",
+    "statusBusy": false,
+    "nameEn": "Name Surname",
+    "usernameEn": "username",
+    "descriptionEn": "Web development · Automation · Open source",
+    "statusEn": "Developer",
+    "statusTextEn": "",
+    "sinceEn": "",
+    "bannerPosition": "center"
+  },
+  "projects": [
+    {
+      "title": "Сайт-портфолио",
+      "cover": "",
+      "description": "Готовый шаблон личного сайта. Скачайте исходный код, замените данные и изображения в content.json и assets/img, затем опубликуйте свою версию.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python"
+      ],
+      "links": [
+        {
+          "label": "Скачать исходный код",
+          "url": "https://github.com/your-username/personal-site-template"
+        },
+        {
+          "label": "Инструкция по настройке",
+          "url": "https://github.com/your-username/personal-site-template#readme"
+        }
+      ],
+      "titleEn": "Personal portfolio website",
+      "descriptionEn": "A ready-to-customize personal website. Download the source, update your details and images in content.json and assets/img, then publish your own version."
+    }
+  ],
+  "resume": {
+    "enabled": false,
+    "file": "assets/files/resume.pdf",
+    "label": "Скачать резюме (PDF)",
+    "labelEn": "Download resume (PDF)"
+  },
+  "seo": {
+    "title": "Имя Фамилия — Портфолио разработчика",
+    "description": "Персональный сайт-портфолио: навыки, проекты и контакты.",
+    "titleEn": "Name Surname — Developer Portfolio",
+    "descriptionEn": "A personal portfolio website featuring skills, projects, and contact details."
+  },
+  "site": {
+    "accent": "#7c6cf0",
+    "footerNote": "Сделано с заботой",
+    "footerNoteEn": "Made with care",
+    "githubEnabled": false,
+    "githubLogin": "",
+    "metrikaEnabled": false,
+    "metrikaId": 0
+  },
+  "skills": [
+    {
+      "title": "Языки программирования",
+      "color": "#5865f2",
+      "items": [
+        {
+          "name": "C#",
+          "level": ""
+        },
+        {
+          "name": "Python",
+          "level": ""
+        },
+        {
+          "name": "Java",
+          "level": ""
+        },
+        {
+          "name": "JavaScript",
+          "level": ""
+        },
+        {
+          "name": "PHP",
+          "level": ""
+        },
+        {
+          "name": "SQL",
+          "level": ""
+        },
+        {
+          "name": "TypeScript",
+          "level": "Изучаю"
+        }
+      ],
+      "titleEn": "Programming languages"
+    },
+    {
+      "title": "Веб-разработка",
+      "color": "#23a55a",
+      "items": [
+        {
+          "name": "HTML",
+          "level": "Практика"
+        },
+        {
+          "name": "CSS",
+          "level": "Практика"
+        },
+        {
+          "name": "Адаптивная вёрстка",
+          "level": "Практика"
+        },
+        {
+          "name": "Frontend",
+          "level": "Практика"
+        },
+        {
+          "name": "Backend",
+          "level": "Практика"
+        },
+        {
+          "name": "Серверная логика",
+          "level": "Практика"
+        },
+        {
+          "name": "Next.js",
+          "level": "Изучаю"
+        },
+        {
+          "name": "Anime.js",
+          "level": "Изучаю"
+        }
+      ],
+      "titleEn": "Web development"
+    },
+    {
+      "title": "Автоматизация и интеграции",
+      "color": "#f0b232",
+      "items": [
+        {
+          "name": "Telegram-боты",
+          "level": "Практика"
+        },
+        {
+          "name": "Скрипты",
+          "level": "Практика"
+        },
+        {
+          "name": "Интеграция API",
+          "level": "Практика"
+        },
+        {
+          "name": "Базы данных",
+          "level": "Уверенно"
+        },
+        {
+          "name": "CLI",
+          "level": "Уверенно"
+        }
+      ],
+      "titleEn": "Automation & integrations"
+    },
+    {
+      "title": "Операционные системы",
+      "color": "#eb459e",
+      "items": [
+        {
+          "name": "Linux",
+          "level": "Уверенно"
+        },
+        {
+          "name": "Windows",
+          "level": "Уверенно"
+        },
+        {
+          "name": "macOS",
+          "level": "Уверенно"
+        }
+      ],
+      "titleEn": "Operating systems"
+    },
+    {
+      "title": "Интересы",
+      "color": "#949cf7",
+      "items": [
+        {
+          "name": "Кибербезопасность",
+          "level": "Изучаю"
+        },
+        {
+          "name": "Безопасная разработка",
+          "level": "Изучаю"
+        }
+      ],
+      "titleEn": "Interests"
+    }
+  ],
+  "socials": [
+    {
+      "enabled": true,
+      "icon": "github",
+      "label": "GitHub — пример",
+      "url": "https://example.com/github",
+      "inHeader": true,
+      "headerUrl": "https://example.com/github"
+    },
+    {
+      "enabled": true,
+      "icon": "telegram",
+      "label": "Telegram — пример",
+      "url": "https://example.com/telegram",
+      "inHeader": true,
+      "headerUrl": "https://example.com/telegram"
+    },
+    {
+      "enabled": true,
+      "icon": "linkedin",
+      "label": "LinkedIn — пример",
+      "url": "https://example.com/linkedin",
+      "inHeader": false
+    },
+    {
+      "enabled": true,
+      "icon": "vk",
+      "label": "VK — пример",
+      "url": "https://example.com/vk",
+      "inHeader": false
+    },
+    {
+      "enabled": true,
+      "icon": "x",
+      "label": "X — пример",
+      "url": "https://example.com/x",
+      "inHeader": false
+    },
+    {
+      "enabled": true,
+      "icon": "youtube",
+      "label": "YouTube — пример",
+      "url": "https://example.com/youtube",
+      "inHeader": false
+    }
+  ],
+  "note": {
+    "text": "Открыт к интересным проектам",
+    "textEn": "Open to interesting projects."
+  },
+  "projectsMore": {
+    "enabled": true,
+    "label": "Другие проекты на GitHub",
+    "labelEn": "More projects on GitHub",
+    "url": "https://github.com/your-username?tab=repositories"
+  }
+}
